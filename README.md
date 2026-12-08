@@ -18,11 +18,32 @@
 
 ## Tinkercad Simulation
 
-https://github.com/user-attachments/assets/b615b8e2-1eb7-4265-9d1a-e599676fc18d 
+https://github.com/user-attachments/assets/b615b8e2-1eb7-4265-9d1a-e599676fc18d
+
+Tinkercad link:https://www.tinkercad.com/things/98lzRr2z7mM-arduino-project?sharecode=tcAqVPZjjTtErCXk7N5reEm_MgZN6Uk8ZFTy7UkMO4k
 
 ## How to Play
 
-1. Begin by 
+1. The game starts automatically when you run the Tinkercad simulation or upload the sketch to the Arduino Uno.
+   
+2. An intro melody plays (660 ms), followed by a 500 ms pause.
+
+3. The game plays a sequence of lights and tones, starting with one step on Level 1 (250 ms on, 250 ms off per step). Each light has its own color and tone (880 Hz for left, 440 Hz for right).
+
+4. The game plays a sequence of lights and tones, starting with one step on Level 1 (250 ms on, 250 ms off per step). Each light has its own color and tone (880 Hz for left, 440 Hz for right).
+
+5. Once the sequence finishes, press the matching buttons in the exact same order. You have up to 3000 ms (3 seconds) to make each button press.
+
+6. If you enter the full sequence correctly, the game pauses for 500 ms, adds one new random step to the end of the sequence, and repeats Steps 3 and 4 (up to 100 levels).
+
+7. The game ends immediately and plays an error sound (550 ms) followed by an ending melody (950 ms) if:
+
+    - You press the wrong button.
+
+    - You take longer than 3000 ms (3 seconds) to press a button.
+
+8. After a 1500 ms (1.5-second) pause, the game resets to Level 1, plays the intro tune again, and generates a brand-new sequence.
+
 
 ## Sample Serial Monitor Output
 
@@ -51,4 +72,7 @@ Incorrect button!
 Wrong or timeout! Game Over!
 
 Game restarting...
+
+Level 1
+LED sequence: L
 ```
