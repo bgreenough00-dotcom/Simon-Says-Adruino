@@ -18,6 +18,8 @@
 
 ## Tinkercad Simulation
 
+https://github.com/user-attachments/assets/b615b8e2-1eb7-4265-9d1a-e599676fc18d 
+
 ## How to Play
 
 1. Begin by 
