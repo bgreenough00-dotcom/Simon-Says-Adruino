@@ -2,6 +2,10 @@
 
 **Group members:** Stefan Catoiu, George Owens, Dexter White, and Brandon Greenough 
 
+## Project Overview 
+
+This is an Arduino-recreated version of the game Simon Says. The game generates a sequence of randomized patterns using a red and green LED. Each level increments this sequence by one. The goal of the game is to repeat as many sequences of randomized light patterns using the buttons in front of the LEDs without taking too long to press a button or pressing the wrong button in the sequence. A piezo speaker is used to play a beginning tune, a tune for each light and button, and an error tune.
+
 ## Components 
 
 - 1 × Arduino Uno 
@@ -15,6 +19,10 @@
 ## Tinkercad Diagram
 
 ![image alt](https://github.com/bgreenough00-dotcom/Simon-Says-Adruino/blob/df980211a82219cd1ff6dd326536d12b09e94f53/59c16a27-b0c8-4e94-b9e6-360a78d9d1fb.png)
+
+## Arduino Diagram
+
+<img width="3021" height="2206" alt="IMG_2524" src="https://github.com/user-attachments/assets/1650e3f0-ffeb-4f1b-9e09-534365905852" />
 
 ## Tinkercad Simulation
 
