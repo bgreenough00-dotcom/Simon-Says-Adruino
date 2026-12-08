@@ -14,7 +14,9 @@
 
 ## Tinkercad Diagram
 
+![image alt](https://github.com/bgreenough00-dotcom/Simon-Says-Adruino/blob/df980211a82219cd1ff6dd326536d12b09e94f53/59c16a27-b0c8-4e94-b9e6-360a78d9d1fb.png)
 
+## Tinkercad Simulation
 
 ## How to Play
 
