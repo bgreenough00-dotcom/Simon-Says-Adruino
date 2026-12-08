@@ -28,7 +28,7 @@ This is an Arduino-recreated version of the game Simon Says. The game generates 
 
 https://github.com/user-attachments/assets/b615b8e2-1eb7-4265-9d1a-e599676fc18d
 
-Tinkercad link:https://www.tinkercad.com/things/98lzRr2z7mM-arduino-project?sharecode=tcAqVPZjjTtErCXk7N5reEm_MgZN6Uk8ZFTy7UkMO4k
+Tinkercad link: https://www.tinkercad.com/things/98lzRr2z7mM-arduino-project?sharecode=tcAqVPZjjTtErCXk7N5reEm_MgZN6Uk8ZFTy7UkMO4k
 
 ## How to Play
 
