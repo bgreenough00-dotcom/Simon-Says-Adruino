@@ -12,3 +12,39 @@
 - 9 × Jumper cables
 - 3 × 220 Ω resistors
 
+## Tinkercad Diagram
+
+
+
+## How to Play
+
+1. Begin by 
+
+## Sample Serial Monitor Output
+
+```text
+Game starting...
+
+Level 1
+LED sequence: L
+You pressed: L
+Correct! Move to next level!
+
+Level 2
+LED sequence: LL
+You pressed: LL
+Correct! Move to next level!
+
+Level 3
+LED sequence: LLR
+You pressed: LLR
+Correct! Move to next level!
+
+Level 4
+LED sequence: LLRR
+You pressed: R
+Incorrect button!
+Wrong or timeout! Game Over!
+
+Game restarting...
+```
