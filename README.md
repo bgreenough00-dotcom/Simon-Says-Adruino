@@ -10,6 +10,7 @@ This is an Arduino-recreated version of the game Simon Says. The game generates 
 
 - 1 × Arduino Uno 
 - 1 × Breadboard
+- 2 × Pushbuttons (Left and Right)
 - 1 × Red LED
 - 1 × Green LED
 - 1 × Piezo Speaker
@@ -38,19 +39,17 @@ Tinkercad link: https://www.tinkercad.com/things/98lzRr2z7mM-arduino-project?sha
 
 3. The game plays a sequence of lights and tones, starting with one step on Level 1 (250 ms on, 250 ms off per step). Each light has its own color and tone (880 Hz for left, 440 Hz for right).
 
-4. The game plays a sequence of lights and tones, starting with one step on Level 1 (250 ms on, 250 ms off per step). Each light has its own color and tone (880 Hz for left, 440 Hz for right).
+4. Once the sequence finishes, press the matching buttons in the exact same order. You have up to 3000 ms (3 seconds) to make each button press.
 
-5. Once the sequence finishes, press the matching buttons in the exact same order. You have up to 3000 ms (3 seconds) to make each button press.
+5. If you enter the full sequence correctly, the game pauses for 500 ms, adds one new random step to the end of the sequence, and repeats Steps 3 and 4 (up to 100 levels).
 
-6. If you enter the full sequence correctly, the game pauses for 500 ms, adds one new random step to the end of the sequence, and repeats Steps 3 and 4 (up to 100 levels).
-
-7. The game ends immediately and plays an error sound (550 ms) followed by an ending melody (950 ms) if:
+6. The game ends immediately and plays an error sound (550 ms) followed by an ending melody (950 ms) if:
 
     - You press the wrong button.
 
     - You take longer than 3000 ms (3 seconds) to press a button.
 
-8. After a 1500 ms (1.5-second) pause, the game resets to Level 1, plays the intro tune again, and generates a brand-new sequence.
+7. After a 1500 ms (1.5-second) pause, the game resets to Level 1, plays the intro tune again, and generates a brand-new sequence.
 
 
 ## Sample Serial Monitor Output
