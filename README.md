@@ -11,3 +11,5 @@
 -1 × Piezo Speaker
 -9 × Jumper cables
 -3 × 220 Ω resistors
+
+##Sample run
